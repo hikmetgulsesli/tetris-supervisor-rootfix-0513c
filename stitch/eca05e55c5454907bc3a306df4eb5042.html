@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tetra OS - System Paused</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#b9c7e0",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary-fixed-variant": "#494640",
+                    "secondary-fixed": "#d5e3fd",
+                    "outline": "#8e9193",
+                    "on-surface": "#e5e2e1",
+                    "on-secondary": "#233144",
+                    "inverse-surface": "#e5e2e1",
+                    "background": "#131313",
+                    "on-secondary-fixed-variant": "#3a485c",
+                    "on-primary-fixed-variant": "#444749",
+                    "on-tertiary-fixed": "#1d1b16",
+                    "primary-fixed": "#e0e3e5",
+                    "surface": "#131313",
+                    "on-secondary-container": "#abb9d2",
+                    "tertiary": "#ffffff",
+                    "surface-container": "#201f1f",
+                    "outline-variant": "#444749",
+                    "on-background": "#e5e2e1",
+                    "primary": "#ffffff",
+                    "error": "#ffb4ab",
+                    "primary-fixed-dim": "#c4c7c9",
+                    "on-error": "#690005",
+                    "inverse-primary": "#5c5f61",
+                    "surface-dim": "#131313",
+                    "on-primary-fixed": "#191c1e",
+                    "surface-tint": "#c4c7c9",
+                    "on-surface-variant": "#c4c7c9",
+                    "surface-container-high": "#2a2a2a",
+                    "tertiary-fixed": "#e7e2d9",
+                    "surface-container-low": "#1c1b1b",
+                    "on-tertiary-container": "#67645d",
+                    "tertiary-container": "#e7e2d9",
+                    "secondary-container": "#3c4a5e",
+                    "on-secondary-fixed": "#0d1c2f",
+                    "surface-bright": "#3a3939",
+                    "on-primary-container": "#626567",
+                    "surface-container-highest": "#353535",
+                    "on-tertiary": "#32302a",
+                    "error-container": "#93000a",
+                    "on-error-container": "#ffdad6",
+                    "secondary": "#b9c7e0",
+                    "tertiary-fixed-dim": "#cbc6bd",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-container": "#e0e3e5",
+                    "on-primary": "#2d3133",
+                    "surface-variant": "#353535"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gap-sm": "8px",
+                    "unit": "4px",
+                    "board-gutter": "24px",
+                    "container-padding": "16px",
+                    "gap-lg": "32px",
+                    "touch-target": "44px",
+                    "gap-xs": "4px",
+                    "gap-md": "16px"
+            },
+            "fontFamily": {
+                    "button-text": [
+                            "Inter"
+                    ],
+                    "label-compact": [
+                            "JetBrains Mono"
+                    ],
+                    "body-standard": [
+                            "Inter"
+                    ],
+                    "status-value": [
+                            "JetBrains Mono"
+                    ],
+                    "display-header": [
+                            "Space Grotesk"
+                    ]
+            },
+            "fontSize": {
+                    "button-text": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-compact": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-standard": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "status-value": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-header": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background h-screen w-screen overflow-hidden flex items-center justify-center relative">
+<!-- Simulated background grid (Game Board abstraction) to indicate paused state behind -->
+<div class="absolute inset-0 z-0 bg-[linear-gradient(to_right,#444749_1px,transparent_1px),linear-gradient(to_bottom,#444749_1px,transparent_1px)] bg-[size:48px_48px] opacity-20 pointer-events-none"></div>
+<!-- System Pause Modal -->
+<div class="relative z-10 w-full max-w-md bg-surface-container-lowest border-[2px] border-outline-variant p-board-gutter flex flex-col gap-gap-lg">
+<!-- Header -->
+<div class="flex flex-col items-center text-center gap-gap-xs">
+<span class="font-label-compact text-label-compact text-error uppercase tracking-widest">System Override</span>
+<h1 class="font-display-header text-display-header text-primary tracking-tight">GAME PAUSED</h1>
+<div class="h-px w-full bg-outline-variant mt-gap-md"></div>
+</div>
+<!-- Supervisor Metrics (Stats) -->
+<div class="grid grid-cols-2 gap-gap-md w-full">
+<!-- Score Panel -->
+<div class="border-[1px] border-outline-variant p-container-padding flex flex-col items-start relative bg-surface-container-low">
+<div class="absolute -top-3 left-2 bg-surface-variant px-2 py-1 border-[1px] border-outline-variant">
+<span class="font-label-compact text-label-compact text-primary">SCORE</span>
+</div>
+<div class="mt-gap-sm flex items-end gap-gap-sm w-full">
+<span class="material-symbols-outlined text-outline">database</span>
+<span class="font-status-value text-status-value text-primary w-full text-right tracking-tight">048,290</span>
+</div>
+</div>
+<!-- Level Panel -->
+<div class="border-[1px] border-outline-variant p-container-padding flex flex-col items-start relative bg-surface-container-low">
+<div class="absolute -top-3 left-2 bg-surface-variant px-2 py-1 border-[1px] border-outline-variant">
+<span class="font-label-compact text-label-compact text-primary">LEVEL</span>
+</div>
+<div class="mt-gap-sm flex items-end gap-gap-sm w-full">
+<span class="material-symbols-outlined text-outline">trending_up</span>
+<span class="font-status-value text-status-value text-primary w-full text-right tracking-tight">14</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-gap-sm w-full mt-gap-sm">
+<button class="h-touch-target border-[1px] border-outline-variant bg-transparent text-primary hover:bg-primary hover:text-on-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-lowest flex items-center justify-center gap-gap-md w-full group">
+<span class="material-symbols-outlined group-hover:text-on-primary">play_arrow</span>
+<span class="font-button-text text-button-text uppercase tracking-wider">RESUME</span>
+</button>
+<button class="h-touch-target border-[1px] border-outline-variant bg-transparent text-primary hover:bg-primary hover:text-on-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-lowest flex items-center justify-center gap-gap-md w-full group">
+<span class="material-symbols-outlined group-hover:text-on-primary">refresh</span>
+<span class="font-button-text text-button-text uppercase tracking-wider">RESTART</span>
+</button>
+<button class="h-touch-target border-[1px] border-outline-variant bg-transparent text-primary hover:bg-primary hover:text-on-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-lowest flex items-center justify-center gap-gap-md w-full group">
+<span class="material-symbols-outlined group-hover:text-on-primary">settings</span>
+<span class="font-button-text text-button-text uppercase tracking-wider">OPTIONS</span>
+</button>
+<button class="h-touch-target border-[1px] border-outline-variant bg-transparent text-primary hover:bg-error hover:text-on-error hover:border-error transition-colors focus:outline-none focus:ring-2 focus:ring-error focus:ring-offset-2 focus:ring-offset-surface-container-lowest flex items-center justify-center gap-gap-md w-full group mt-gap-sm">
+<span class="material-symbols-outlined group-hover:text-on-error">logout</span>
+<span class="font-button-text text-button-text uppercase tracking-wider">MAIN MENU</span>
+</button>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,2049 @@
+{
+  "generatedAt": "2026-05-13T12:31:37.531Z",
+  "screenCount": 6,
+  "screens": {
+    "17b87133ca4041398b4c44a1febd66fd": {
+      "screenId": "17b87133ca4041398b4c44a1febd66fd",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "px-container-padding",
+            "py-gap-md",
+            "border-b-2",
+            "border-outline-variant",
+            "bg-surface-container-low",
+            "flex",
+            "items-start",
+            "justify-between"
+          ],
+          "childCount": 1
+        },
+        {
+          "tag": "footer",
+          "layout": "flex-row",
+          "classes": [
+            "px-container-padding",
+            "py-gap-md",
+            "border-t-2",
+            "border-outline-variant",
+            "bg-surface-container-lowest",
+            "flex",
+            "items-center",
+            "justify-between"
+          ],
+          "childCount": 1
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "close",
+          "classes": [
+            "w-touch-target",
+            "h-touch-target",
+            "flex",
+            "items-center",
+            "justify-center",
+            "border",
+            "border-outline-variant",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "hover:border-primary",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "group"
+          ],
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "ACKNOWLEDGE ESC",
+          "classes": [
+            "px-8",
+            "py-3",
+            "border",
+            "border-primary",
+            "text-primary",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "tracking-widest",
+            "hover:bg-primary",
+            "hover:text-surface-container-lowest",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-2",
+            "group"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Telemetry sync complete. Ready for operation.",
+          "classes": [],
+          "icon": "info",
+          "action": "navigate",
+          "expectedRoute": "/about",
+          "routeInferred": true,
+          "expectedBehavior": "navigate:/about"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "close",
+        "keyboard",
+        "touch_app",
+        "rotate_right",
+        "keyboard_double_arrow_left",
+        "keyboard_double_arrow_right",
+        "swipe_down",
+        "swap_horiz",
+        "info"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "secondary-fixed-dim": "#b9c7e0",
+        "inverse-on-surface": "#313030",
+        "on-tertiary-fixed-variant": "#494640",
+        "secondary-fixed": "#d5e3fd",
+        "outline": "#8e9193",
+        "on-surface": "#e5e2e1",
+        "on-secondary": "#233144",
+        "inverse-surface": "#e5e2e1",
+        "background": "#131313",
+        "on-secondary-fixed-variant": "#3a485c",
+        "on-primary-fixed-variant": "#444749",
+        "on-tertiary-fixed": "#1d1b16",
+        "primary-fixed": "#e0e3e5",
+        "surface": "#131313",
+        "on-secondary-container": "#abb9d2",
+        "tertiary": "#ffffff",
+        "surface-container": "#201f1f",
+        "outline-variant": "#444749",
+        "on-background": "#e5e2e1",
+        "primary": "#ffffff",
+        "error": "#ffb4ab",
+        "primary-fixed-dim": "#c4c7c9",
+        "on-error": "#690005",
+        "inverse-primary": "#5c5f61",
+        "surface-dim": "#131313",
+        "on-primary-fixed": "#191c1e",
+        "surface-tint": "#c4c7c9",
+        "on-surface-variant": "#c4c7c9",
+        "surface-container-high": "#2a2a2a",
+        "tertiary-fixed": "#e7e2d9",
+        "surface-container-low": "#1c1b1b",
+        "on-tertiary-container": "#67645d",
+        "tertiary-container": "#e7e2d9",
+        "secondary-container": "#3c4a5e",
+        "on-secondary-fixed": "#0d1c2f",
+        "surface-bright": "#3a3939",
+        "on-primary-container": "#626567",
+        "surface-container-highest": "#353535",
+        "on-tertiary": "#32302a",
+        "error-container": "#93000a",
+        "on-error-container": "#ffdad6",
+        "secondary": "#b9c7e0",
+        "tertiary-fixed-dim": "#cbc6bd",
+        "surface-container-lowest": "#0e0e0e",
+        "primary-container": "#e0e3e5",
+        "on-primary": "#2d3133",
+        "surface-variant": "#353535"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono",
+        "Space Grotesk"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "close",
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "ACKNOWLEDGE ESC",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Telemetry sync complete. Ready for operation.",
+          "icon": "info",
+          "action": "navigate",
+          "route": "/about",
+          "expectedBehavior": "navigate:/about"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Telemetry sync complete. Ready for operation.",
+          "icon": "info",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "ACKNOWLEDGE ESC",
+          "icon": null,
+          "active": true
+        }
+      ],
+      "title": "Controls Help"
+    },
+    "36d6e49b4d5f43abb01ef75d059e74f1": {
+      "screenId": "36d6e49b4d5f43abb01ef75d059e74f1",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "md:hidden",
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-board-gutter",
+            "bg-surface-container-lowest",
+            "dark:bg-surface-container-lowest",
+            "h-16",
+            "border-b-2"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "bg-surface-container-lowest",
+            "dark:bg-surface-container-lowest",
+            "h-screen",
+            "w-64",
+            "border-r-2",
+            "border-outline-variant",
+            "fixed"
+          ],
+          "childCount": 6
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-grow",
+            "flex",
+            "items-center",
+            "justify-center",
+            "p-container-padding",
+            "md:p-board-gutter",
+            "mt-16",
+            "md:mt-0",
+            "md:ml-64",
+            "relative"
+          ],
+          "childCount": 22
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "INITIATE SESSION",
+          "classes": [
+            "w-full",
+            "border-2",
+            "border-primary",
+            "text-primary",
+            "hover:bg-primary",
+            "hover:text-surface-container-lowest",
+            "transition-colors",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "h-[44px]",
+            "flex",
+            "items-center",
+            "justify-center",
+            "tracking-wider"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "PLAY AGAIN",
+          "classes": [
+            "flex-1",
+            "h-[44px]",
+            "bg-primary",
+            "text-surface-container-lowest",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "tracking-widest",
+            "hover:bg-surface-tint",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2",
+            "group",
+            "border-2",
+            "border-primary",
+            "outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-background"
+          ],
+          "icon": "replay",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SUBMIT SCORE",
+          "classes": [
+            "flex-1",
+            "h-[44px]",
+            "border-2",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "tracking-widest",
+            "hover:border-primary",
+            "hover:text-primary",
+            "hover:bg-surface-container-high",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2",
+            "outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-background"
+          ],
+          "icon": "upload",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "MAIN MENU",
+          "classes": [
+            "flex-1",
+            "h-[44px]",
+            "border-2",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "tracking-widest",
+            "hover:border-primary",
+            "hover:text-primary",
+            "hover:bg-surface-container-high",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2",
+            "outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-background",
+            "md:max-w-[200px]"
+          ],
+          "icon": "exit_to_app",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SUPERVISOR v1.0 ROOT_ACCESS_GRANTED",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "volume_up",
+        "pause",
+        "refresh",
+        "terminal",
+        "query_stats",
+        "settings",
+        "power_settings_new",
+        "layers",
+        "clear_all",
+        "replay",
+        "upload",
+        "exit_to_app"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "secondary-fixed-dim": "#b9c7e0",
+        "inverse-on-surface": "#313030",
+        "on-tertiary-fixed-variant": "#494640",
+        "secondary-fixed": "#d5e3fd",
+        "outline": "#8e9193",
+        "on-surface": "#e5e2e1",
+        "on-secondary": "#233144",
+        "inverse-surface": "#e5e2e1",
+        "background": "#131313",
+        "on-secondary-fixed-variant": "#3a485c",
+        "on-primary-fixed-variant": "#444749",
+        "on-tertiary-fixed": "#1d1b16",
+        "primary-fixed": "#e0e3e5",
+        "surface": "#131313",
+        "on-secondary-container": "#abb9d2",
+        "tertiary": "#ffffff",
+        "surface-container": "#201f1f",
+        "outline-variant": "#444749",
+        "on-background": "#e5e2e1",
+        "primary": "#ffffff",
+        "error": "#ffb4ab",
+        "primary-fixed-dim": "#c4c7c9",
+        "on-error": "#690005",
+        "inverse-primary": "#5c5f61",
+        "surface-dim": "#131313",
+        "on-primary-fixed": "#191c1e",
+        "surface-tint": "#c4c7c9",
+        "on-surface-variant": "#c4c7c9",
+        "surface-container-high": "#2a2a2a",
+        "tertiary-fixed": "#e7e2d9",
+        "surface-container-low": "#1c1b1b",
+        "on-tertiary-container": "#67645d",
+        "tertiary-container": "#e7e2d9",
+        "secondary-container": "#3c4a5e",
+        "on-secondary-fixed": "#0d1c2f",
+        "surface-bright": "#3a3939",
+        "on-primary-container": "#626567",
+        "surface-container-highest": "#353535",
+        "on-tertiary": "#32302a",
+        "error-container": "#93000a",
+        "on-error-container": "#ffdad6",
+        "secondary": "#b9c7e0",
+        "tertiary-fixed-dim": "#cbc6bd",
+        "surface-container-lowest": "#0e0e0e",
+        "primary-container": "#e0e3e5",
+        "on-primary": "#2d3133",
+        "surface-variant": "#353535"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Space Grotesk",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "INITIATE SESSION",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "PLAY AGAIN",
+          "icon": "replay",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SUBMIT SCORE",
+          "icon": "upload",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "MAIN MENU",
+          "icon": "exit_to_app",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SUPERVISOR v1.0 ROOT_ACCESS_GRANTED",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "SUPERVISOR v1.0 ROOT_ACCESS_GRANTED",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "INITIATE SESSION",
+          "icon": null,
+          "active": true
+        }
+      ],
+      "title": "Game Over"
+    },
+    "57f59a724d304edc94c9d168b6bc829f": {
+      "screenId": "57f59a724d304edc94c9d168b6bc829f",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "w-full",
+            "flex",
+            "justify-between",
+            "items-center",
+            "px-board-gutter",
+            "h-16",
+            "border-b-2",
+            "border-outline-variant",
+            "bg-[#111827]"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-grow",
+            "p-board-gutter",
+            "overflow-y-auto"
+          ],
+          "childCount": 33
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "arrow_back",
+          "classes": [
+            "h-touch-target",
+            "w-touch-target",
+            "flex",
+            "items-center",
+            "justify-center",
+            "border",
+            "border-outline-variant",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-[#111827]"
+          ],
+          "icon": "arrow_back",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "remove",
+          "classes": [
+            "h-8",
+            "w-8",
+            "border",
+            "border-outline-variant",
+            "flex",
+            "items-center",
+            "justify-center",
+            "hover:bg-surface-container-highest",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary"
+          ],
+          "icon": "remove",
+          "action": "decrement",
+          "expectedBehavior": "decrease visible value/state and persist if PRD requires"
+        },
+        {
+          "kind": "button",
+          "label": "add",
+          "classes": [
+            "h-8",
+            "w-8",
+            "border",
+            "border-outline-variant",
+            "flex",
+            "items-center",
+            "justify-center",
+            "hover:bg-surface-container-highest",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "ARROW LEFT",
+          "classes": [
+            "px-4",
+            "py-1",
+            "border",
+            "border-outline-variant",
+            "font-label-compact",
+            "text-label-compact",
+            "hover:bg-primary",
+            "hover:text-surface-container-lowest",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-[#111827]"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ARROW RIGHT",
+          "classes": [
+            "px-4",
+            "py-1",
+            "border",
+            "border-outline-variant",
+            "font-label-compact",
+            "text-label-compact",
+            "hover:bg-primary",
+            "hover:text-surface-container-lowest",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-[#111827]"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ARROW DOWN",
+          "classes": [
+            "px-4",
+            "py-1",
+            "border",
+            "border-outline-variant",
+            "font-label-compact",
+            "text-label-compact",
+            "hover:bg-primary",
+            "hover:text-surface-container-lowest",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-[#111827]"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SPACE",
+          "classes": [
+            "px-4",
+            "py-1",
+            "border",
+            "border-outline-variant",
+            "font-label-compact",
+            "text-label-compact",
+            "hover:bg-primary",
+            "hover:text-surface-container-lowest",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-[#111827]"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ARROW UP",
+          "classes": [
+            "px-4",
+            "py-1",
+            "border",
+            "border-outline-variant",
+            "font-label-compact",
+            "text-label-compact",
+            "hover:bg-primary",
+            "hover:text-surface-container-lowest",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-[#111827]"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "C",
+          "classes": [
+            "px-4",
+            "py-1",
+            "border",
+            "border-outline-variant",
+            "font-label-compact",
+            "text-label-compact",
+            "hover:bg-primary",
+            "hover:text-surface-container-lowest",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-[#111827]"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "RESET TO DEFAULTS",
+          "classes": [
+            "h-touch-target",
+            "px-8",
+            "border",
+            "border-outline-variant",
+            "font-button-text",
+            "text-button-text",
+            "text-on-surface",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-[#0F172A]"
+          ],
+          "icon": null,
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "APPLY CHANGES",
+          "classes": [
+            "h-touch-target",
+            "px-8",
+            "border",
+            "border-primary",
+            "bg-primary",
+            "text-[#0F172A]",
+            "font-button-text",
+            "text-button-text",
+            "hover:bg-opacity-90",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-[#0F172A]"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "range",
+          "label": "range",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "checkbox",
+          "label": "toggle",
+          "placeholder": "",
+          "name": "toggle",
+          "classes": [
+            "toggle-checkbox",
+            "absolute",
+            "block",
+            "w-6",
+            "h-6",
+            "rounded-full",
+            "bg-white",
+            "border-4",
+            "appearance-none",
+            "cursor-pointer",
+            "z-10",
+            "opacity-0"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "arrow_back",
+        "volume_up",
+        "sports_esports",
+        "remove",
+        "add",
+        "keyboard"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "secondary-fixed-dim": "#b9c7e0",
+        "inverse-on-surface": "#313030",
+        "on-tertiary-fixed-variant": "#494640",
+        "secondary-fixed": "#d5e3fd",
+        "outline": "#8e9193",
+        "on-surface": "#e5e2e1",
+        "on-secondary": "#233144",
+        "inverse-surface": "#e5e2e1",
+        "background": "#131313",
+        "on-secondary-fixed-variant": "#3a485c",
+        "on-primary-fixed-variant": "#444749",
+        "on-tertiary-fixed": "#1d1b16",
+        "primary-fixed": "#e0e3e5",
+        "surface": "#131313",
+        "on-secondary-container": "#abb9d2",
+        "tertiary": "#ffffff",
+        "surface-container": "#201f1f",
+        "outline-variant": "#444749",
+        "on-background": "#e5e2e1",
+        "primary": "#ffffff",
+        "error": "#ffb4ab",
+        "primary-fixed-dim": "#c4c7c9",
+        "on-error": "#690005",
+        "inverse-primary": "#5c5f61",
+        "surface-dim": "#131313",
+        "on-primary-fixed": "#191c1e",
+        "surface-tint": "#c4c7c9",
+        "on-surface-variant": "#c4c7c9",
+        "surface-container-high": "#2a2a2a",
+        "tertiary-fixed": "#e7e2d9",
+        "surface-container-low": "#1c1b1b",
+        "on-tertiary-container": "#67645d",
+        "tertiary-container": "#e7e2d9",
+        "secondary-container": "#3c4a5e",
+        "on-secondary-fixed": "#0d1c2f",
+        "surface-bright": "#3a3939",
+        "on-primary-container": "#626567",
+        "surface-container-highest": "#353535",
+        "on-tertiary": "#32302a",
+        "error-container": "#93000a",
+        "on-error-container": "#ffdad6",
+        "secondary": "#b9c7e0",
+        "tertiary-fixed-dim": "#cbc6bd",
+        "surface-container-lowest": "#0e0e0e",
+        "primary-container": "#e0e3e5",
+        "on-primary": "#2d3133",
+        "surface-variant": "#353535"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono",
+        "Space Grotesk"
+      ],
+      "layoutHints": {
+        "gridCols": 2,
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "arrow_back",
+          "icon": "arrow_back",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "remove",
+          "icon": "remove",
+          "action": "decrement",
+          "expectedBehavior": "decrease visible value/state and persist if PRD requires"
+        },
+        {
+          "kind": "button",
+          "label": "add",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "ARROW LEFT",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ARROW RIGHT",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ARROW DOWN",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SPACE",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ARROW UP",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "C",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "RESET TO DEFAULTS",
+          "icon": null,
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "APPLY CHANGES",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "range",
+          "type": "range",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "toggle",
+          "type": "checkbox",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [],
+      "title": "Game Options"
+    },
+    "76d8b04ea1b64746b542acfa3bd48241": {
+      "screenId": "76d8b04ea1b64746b542acfa3bd48241",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "z-10",
+            "flex",
+            "flex-col",
+            "items-center",
+            "w-full",
+            "max-w-md",
+            "px-container-padding"
+          ],
+          "childCount": 2
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "START GAME",
+          "classes": [
+            "h-touch-target",
+            "w-full",
+            "bg-transparent",
+            "border",
+            "border-outline",
+            "hover:border-primary",
+            "text-primary",
+            "hover:bg-primary",
+            "hover:text-surface-container-lowest",
+            "transition-colors",
+            "duration-150",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-gap-sm",
+            "rounded-sm",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "group",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-lowest"
+          ],
+          "icon": "play_arrow",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "RESUME SESSION",
+          "classes": [
+            "h-touch-target",
+            "w-full",
+            "bg-surface-container-low",
+            "border",
+            "border-outline-variant",
+            "text-on-surface-variant",
+            "opacity-50",
+            "cursor-not-allowed",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-gap-sm",
+            "rounded-sm",
+            "font-button-text",
+            "text-button-text",
+            "uppercase"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/history",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "OPTIONS",
+          "classes": [
+            "h-touch-target",
+            "w-full",
+            "bg-transparent",
+            "border",
+            "border-outline",
+            "hover:border-primary",
+            "text-on-surface",
+            "hover:text-primary",
+            "transition-colors",
+            "duration-150",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-gap-sm",
+            "rounded-sm",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "group",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-lowest"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/settings",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "CONTROLS",
+          "classes": [
+            "h-touch-target",
+            "w-full",
+            "bg-transparent",
+            "border",
+            "border-outline",
+            "hover:border-primary",
+            "text-on-surface",
+            "hover:text-primary",
+            "transition-colors",
+            "duration-150",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-gap-sm",
+            "rounded-sm",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "group",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-lowest"
+          ],
+          "icon": "sports_esports",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "EXIT PROTOCOL",
+          "classes": [
+            "h-touch-target",
+            "w-full",
+            "mt-gap-md",
+            "bg-transparent",
+            "border",
+            "border-error",
+            "hover:bg-error",
+            "hover:text-on-error",
+            "text-error",
+            "transition-colors",
+            "duration-150",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-gap-sm",
+            "rounded-sm",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "group",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-error",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-lowest"
+          ],
+          "icon": "power_settings_new",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SYS: ONLINE",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "L: 00 | S: 0000",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "terminal",
+        "play_arrow",
+        "history",
+        "settings",
+        "sports_esports",
+        "power_settings_new"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "secondary-fixed-dim": "#b9c7e0",
+        "inverse-on-surface": "#313030",
+        "on-tertiary-fixed-variant": "#494640",
+        "secondary-fixed": "#d5e3fd",
+        "outline": "#8e9193",
+        "on-surface": "#e5e2e1",
+        "on-secondary": "#233144",
+        "inverse-surface": "#e5e2e1",
+        "background": "#131313",
+        "on-secondary-fixed-variant": "#3a485c",
+        "on-primary-fixed-variant": "#444749",
+        "on-tertiary-fixed": "#1d1b16",
+        "primary-fixed": "#e0e3e5",
+        "surface": "#131313",
+        "on-secondary-container": "#abb9d2",
+        "tertiary": "#ffffff",
+        "surface-container": "#201f1f",
+        "outline-variant": "#444749",
+        "on-background": "#e5e2e1",
+        "primary": "#ffffff",
+        "error": "#ffb4ab",
+        "primary-fixed-dim": "#c4c7c9",
+        "on-error": "#690005",
+        "inverse-primary": "#5c5f61",
+        "surface-dim": "#131313",
+        "on-primary-fixed": "#191c1e",
+        "surface-tint": "#c4c7c9",
+        "on-surface-variant": "#c4c7c9",
+        "surface-container-high": "#2a2a2a",
+        "tertiary-fixed": "#e7e2d9",
+        "surface-container-low": "#1c1b1b",
+        "on-tertiary-container": "#67645d",
+        "tertiary-container": "#e7e2d9",
+        "secondary-container": "#3c4a5e",
+        "on-secondary-fixed": "#0d1c2f",
+        "surface-bright": "#3a3939",
+        "on-primary-container": "#626567",
+        "surface-container-highest": "#353535",
+        "on-tertiary": "#32302a",
+        "error-container": "#93000a",
+        "on-error-container": "#ffdad6",
+        "secondary": "#b9c7e0",
+        "tertiary-fixed-dim": "#cbc6bd",
+        "surface-container-lowest": "#0e0e0e",
+        "primary-container": "#e0e3e5",
+        "on-primary": "#2d3133",
+        "surface-variant": "#353535"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono",
+        "Space Grotesk"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "START GAME",
+          "icon": "play_arrow",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "RESUME SESSION",
+          "icon": "history",
+          "action": "navigate",
+          "route": "/history",
+          "expectedBehavior": "navigate:/history"
+        },
+        {
+          "kind": "button",
+          "label": "OPTIONS",
+          "icon": "settings",
+          "action": "navigate",
+          "route": "/settings",
+          "expectedBehavior": "navigate:/settings"
+        },
+        {
+          "kind": "button",
+          "label": "CONTROLS",
+          "icon": "sports_esports",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "EXIT PROTOCOL",
+          "icon": "power_settings_new",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SYS: ONLINE",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "L: 00 | S: 0000",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "START GAME",
+          "icon": "play_arrow",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "RESUME SESSION",
+          "icon": "history",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "OPTIONS",
+          "icon": "settings",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "CONTROLS",
+          "icon": "sports_esports",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "EXIT PROTOCOL",
+          "icon": "power_settings_new",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "SYS: ONLINE",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "L: 00 | S: 0000",
+          "icon": null,
+          "active": false
+        }
+      ],
+      "title": "Main Menu"
+    },
+    "eca05e55c5454907bc3a306df4eb5042": {
+      "screenId": "eca05e55c5454907bc3a306df4eb5042",
+      "materialSymbolsRequired": true,
+      "sections": [],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "RESUME",
+          "classes": [
+            "h-touch-target",
+            "border-[1px]",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-primary",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-lowest",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-gap-md",
+            "w-full",
+            "group"
+          ],
+          "icon": "play_arrow",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "RESTART",
+          "classes": [
+            "h-touch-target",
+            "border-[1px]",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-primary",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-lowest",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-gap-md",
+            "w-full",
+            "group"
+          ],
+          "icon": "refresh",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "OPTIONS",
+          "classes": [
+            "h-touch-target",
+            "border-[1px]",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-primary",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-lowest",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-gap-md",
+            "w-full",
+            "group"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/settings",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "MAIN MENU",
+          "classes": [
+            "h-touch-target",
+            "border-[1px]",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-primary",
+            "hover:bg-error",
+            "hover:text-on-error",
+            "hover:border-error",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-error",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-lowest",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-gap-md",
+            "w-full",
+            "group",
+            "mt-gap-sm"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/logout",
+          "expectedRoute": "/logout",
+          "routeInferred": true
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "database",
+        "trending_up",
+        "play_arrow",
+        "refresh",
+        "settings",
+        "logout"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "secondary-fixed-dim": "#b9c7e0",
+        "inverse-on-surface": "#313030",
+        "on-tertiary-fixed-variant": "#494640",
+        "secondary-fixed": "#d5e3fd",
+        "outline": "#8e9193",
+        "on-surface": "#e5e2e1",
+        "on-secondary": "#233144",
+        "inverse-surface": "#e5e2e1",
+        "background": "#131313",
+        "on-secondary-fixed-variant": "#3a485c",
+        "on-primary-fixed-variant": "#444749",
+        "on-tertiary-fixed": "#1d1b16",
+        "primary-fixed": "#e0e3e5",
+        "surface": "#131313",
+        "on-secondary-container": "#abb9d2",
+        "tertiary": "#ffffff",
+        "surface-container": "#201f1f",
+        "outline-variant": "#444749",
+        "on-background": "#e5e2e1",
+        "primary": "#ffffff",
+        "error": "#ffb4ab",
+        "primary-fixed-dim": "#c4c7c9",
+        "on-error": "#690005",
+        "inverse-primary": "#5c5f61",
+        "surface-dim": "#131313",
+        "on-primary-fixed": "#191c1e",
+        "surface-tint": "#c4c7c9",
+        "on-surface-variant": "#c4c7c9",
+        "surface-container-high": "#2a2a2a",
+        "tertiary-fixed": "#e7e2d9",
+        "surface-container-low": "#1c1b1b",
+        "on-tertiary-container": "#67645d",
+        "tertiary-container": "#e7e2d9",
+        "secondary-container": "#3c4a5e",
+        "on-secondary-fixed": "#0d1c2f",
+        "surface-bright": "#3a3939",
+        "on-primary-container": "#626567",
+        "surface-container-highest": "#353535",
+        "on-tertiary": "#32302a",
+        "error-container": "#93000a",
+        "on-error-container": "#ffdad6",
+        "secondary": "#b9c7e0",
+        "tertiary-fixed-dim": "#cbc6bd",
+        "surface-container-lowest": "#0e0e0e",
+        "primary-container": "#e0e3e5",
+        "on-primary": "#2d3133",
+        "surface-variant": "#353535"
+      },
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Space Grotesk",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 2,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "RESUME",
+          "icon": "play_arrow",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "RESTART",
+          "icon": "refresh",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "OPTIONS",
+          "icon": "settings",
+          "action": "navigate",
+          "route": "/settings",
+          "expectedBehavior": "navigate:/settings"
+        },
+        {
+          "kind": "button",
+          "label": "MAIN MENU",
+          "icon": "logout",
+          "action": "navigate",
+          "route": "/logout",
+          "expectedBehavior": "navigate:/logout"
+        }
+      ],
+      "tabBar": [],
+      "title": "Pause Overlay"
+    },
+    "f381cd5f48ff4801af5bce7f7522935e": {
+      "screenId": "f381cd5f48ff4801af5bce7f7522935e",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "py-board-gutter",
+            "h-screen",
+            "w-64",
+            "border-r-2",
+            "border-outline-variant",
+            "bg-surface-container-lowest",
+            "dark:bg-surface-container-lowest"
+          ],
+          "childCount": 11
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "md:hidden",
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-board-gutter",
+            "docked",
+            "full-width",
+            "top-0",
+            "h-16"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "md:ml-64",
+            "relative",
+            "flex",
+            "flex-col",
+            "md:flex-row",
+            "items-center",
+            "justify-center",
+            "p-container-padding",
+            "gap-board-gutter"
+          ],
+          "childCount": 62
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "INITIATE SESSION",
+          "classes": [
+            "w-full",
+            "h-12",
+            "border",
+            "border-primary",
+            "text-primary",
+            "font-button-text",
+            "text-button-text",
+            "uppercase",
+            "hover:bg-primary",
+            "hover:text-background",
+            "transition-colors",
+            "duration-200"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "volume_up",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "hover:bg-surface-container-highest",
+            "w-10",
+            "h-10",
+            "flex",
+            "items-center",
+            "justify-center",
+            "rounded"
+          ],
+          "icon": "volume_up",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "pause",
+          "classes": [
+            "text-primary",
+            "border-b-2",
+            "border-primary",
+            "pb-1",
+            "w-10",
+            "h-10",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "refresh",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "hover:bg-surface-container-highest",
+            "w-10",
+            "h-10",
+            "flex",
+            "items-center",
+            "justify-center",
+            "rounded"
+          ],
+          "icon": "refresh",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "arrow_left",
+          "classes": [
+            "w-14",
+            "h-14",
+            "border",
+            "border-outline-variant",
+            "bg-surface-container",
+            "flex",
+            "items-center",
+            "justify-center",
+            "rounded",
+            "active:bg-primary",
+            "active:text-background",
+            "text-primary"
+          ],
+          "icon": "arrow_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "arrow_right",
+          "classes": [
+            "w-14",
+            "h-14",
+            "border",
+            "border-outline-variant",
+            "bg-surface-container",
+            "flex",
+            "items-center",
+            "justify-center",
+            "rounded",
+            "active:bg-primary",
+            "active:text-background",
+            "text-primary"
+          ],
+          "icon": "arrow_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "rotate_right",
+          "classes": [
+            "w-14",
+            "h-14",
+            "border",
+            "border-outline-variant",
+            "bg-surface-container",
+            "flex",
+            "items-center",
+            "justify-center",
+            "rounded",
+            "active:bg-primary",
+            "active:text-background",
+            "text-primary"
+          ],
+          "icon": "rotate_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "keyboard_double_arrow_down",
+          "classes": [
+            "w-14",
+            "h-14",
+            "border",
+            "border-outline-variant",
+            "bg-surface-container",
+            "flex",
+            "items-center",
+            "justify-center",
+            "rounded",
+            "active:bg-primary",
+            "active:text-background",
+            "text-primary"
+          ],
+          "icon": "keyboard_double_arrow_down",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "TETRA_OS",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SUPERVISOR v1.0",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ROOT_ACCESS_GRANTED",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "terminal",
+        "query_stats",
+        "settings",
+        "power_settings_new",
+        "volume_up",
+        "pause",
+        "refresh",
+        "arrow_left",
+        "arrow_right",
+        "rotate_right",
+        "keyboard_double_arrow_down"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAPF4rB8S8RI9xw4zzXaAuo3ETt_gnZXKuuT46kyu_awGtn9mmnV57AtDDyqn5Hl0KtksazKxHm1JnN5j1mpKLJuOqmTB4jnLB4-2DrGMrJyT8IMjNG46v_f6UlISXImSAW2JNtcMKJaLB-rlJJ5M",
+          "alt": "Supervisor Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "secondary-fixed-dim": "#b9c7e0",
+        "inverse-on-surface": "#313030",
+        "on-tertiary-fixed-variant": "#494640",
+        "secondary-fixed": "#d5e3fd",
+        "outline": "#8e9193",
+        "on-surface": "#e5e2e1",
+        "on-secondary": "#233144",
+        "inverse-surface": "#e5e2e1",
+        "background": "#131313",
+        "on-secondary-fixed-variant": "#3a485c",
+        "on-primary-fixed-variant": "#444749",
+        "on-tertiary-fixed": "#1d1b16",
+        "primary-fixed": "#e0e3e5",
+        "surface": "#131313",
+        "on-secondary-container": "#abb9d2",
+        "tertiary": "#ffffff",
+        "surface-container": "#201f1f",
+        "outline-variant": "#444749",
+        "on-background": "#e5e2e1",
+        "primary": "#ffffff",
+        "error": "#ffb4ab",
+        "primary-fixed-dim": "#c4c7c9",
+        "on-error": "#690005",
+        "inverse-primary": "#5c5f61",
+        "surface-dim": "#131313",
+        "on-primary-fixed": "#191c1e",
+        "surface-tint": "#c4c7c9",
+        "on-surface-variant": "#c4c7c9",
+        "surface-container-high": "#2a2a2a",
+        "tertiary-fixed": "#e7e2d9",
+        "surface-container-low": "#1c1b1b",
+        "on-tertiary-container": "#67645d",
+        "tertiary-container": "#e7e2d9",
+        "secondary-container": "#3c4a5e",
+        "on-secondary-fixed": "#0d1c2f",
+        "surface-bright": "#3a3939",
+        "on-primary-container": "#626567",
+        "surface-container-highest": "#353535",
+        "on-tertiary": "#32302a",
+        "error-container": "#93000a",
+        "on-error-container": "#ffdad6",
+        "secondary": "#b9c7e0",
+        "tertiary-fixed-dim": "#cbc6bd",
+        "surface-container-lowest": "#0e0e0e",
+        "primary-container": "#e0e3e5",
+        "on-primary": "#2d3133",
+        "surface-variant": "#353535"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono",
+        "Space Grotesk"
+      ],
+      "layoutHints": {
+        "gridCols": 3,
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "INITIATE SESSION",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "volume_up",
+          "icon": "volume_up",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "pause",
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "refresh",
+          "icon": "refresh",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "arrow_left",
+          "icon": "arrow_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "arrow_right",
+          "icon": "arrow_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "rotate_right",
+          "icon": "rotate_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "keyboard_double_arrow_down",
+          "icon": "keyboard_double_arrow_down",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "TETRA_OS",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SUPERVISOR v1.0",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ROOT_ACCESS_GRANTED",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "TETRA_OS",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "SUPERVISOR v1.0",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "ROOT_ACCESS_GRANTED",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "INITIATE SESSION",
+          "icon": null,
+          "active": true
+        }
+      ],
+      "title": "Game Board"
+    }
+  }
+}

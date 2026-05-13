@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TETRA_OS - Game Over</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed-dim": "#b9c7e0",
+                      "inverse-on-surface": "#313030",
+                      "on-tertiary-fixed-variant": "#494640",
+                      "secondary-fixed": "#d5e3fd",
+                      "outline": "#8e9193",
+                      "on-surface": "#e5e2e1",
+                      "on-secondary": "#233144",
+                      "inverse-surface": "#e5e2e1",
+                      "background": "#131313",
+                      "on-secondary-fixed-variant": "#3a485c",
+                      "on-primary-fixed-variant": "#444749",
+                      "on-tertiary-fixed": "#1d1b16",
+                      "primary-fixed": "#e0e3e5",
+                      "surface": "#131313",
+                      "on-secondary-container": "#abb9d2",
+                      "tertiary": "#ffffff",
+                      "surface-container": "#201f1f",
+                      "outline-variant": "#444749",
+                      "on-background": "#e5e2e1",
+                      "primary": "#ffffff",
+                      "error": "#ffb4ab",
+                      "primary-fixed-dim": "#c4c7c9",
+                      "on-error": "#690005",
+                      "inverse-primary": "#5c5f61",
+                      "surface-dim": "#131313",
+                      "on-primary-fixed": "#191c1e",
+                      "surface-tint": "#c4c7c9",
+                      "on-surface-variant": "#c4c7c9",
+                      "surface-container-high": "#2a2a2a",
+                      "tertiary-fixed": "#e7e2d9",
+                      "surface-container-low": "#1c1b1b",
+                      "on-tertiary-container": "#67645d",
+                      "tertiary-container": "#e7e2d9",
+                      "secondary-container": "#3c4a5e",
+                      "on-secondary-fixed": "#0d1c2f",
+                      "surface-bright": "#3a3939",
+                      "on-primary-container": "#626567",
+                      "surface-container-highest": "#353535",
+                      "on-tertiary": "#32302a",
+                      "error-container": "#93000a",
+                      "on-error-container": "#ffdad6",
+                      "secondary": "#b9c7e0",
+                      "tertiary-fixed-dim": "#cbc6bd",
+                      "surface-container-lowest": "#0e0e0e",
+                      "primary-container": "#e0e3e5",
+                      "on-primary": "#2d3133",
+                      "surface-variant": "#353535"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gap-sm": "8px",
+                      "unit": "4px",
+                      "board-gutter": "24px",
+                      "container-padding": "16px",
+                      "gap-lg": "32px",
+                      "touch-target": "44px",
+                      "gap-xs": "4px",
+                      "gap-md": "16px"
+              },
+              "fontFamily": {
+                      "button-text": [
+                              "Inter"
+                      ],
+                      "label-compact": [
+                              "JetBrains Mono"
+                      ],
+                      "body-standard": [
+                              "Inter"
+                      ],
+                      "status-value": [
+                              "JetBrains Mono"
+                      ],
+                      "display-header": [
+                              "Space Grotesk"
+                      ]
+              },
+              "fontSize": {
+                      "button-text": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-compact": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-standard": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "status-value": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-header": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        /* Base technical styles */
+        body {
+            background-image: linear-gradient(theme('colors.outline-variant') 1px, transparent 1px),
+                              linear-gradient(90deg, theme('colors.outline-variant') 1px, transparent 1px);
+            background-size: 48px 48px;
+            background-position: center center;
+            background-color: theme('colors.background');
+        }
+        
+        /* Ensure rigid, sharp edges per guidance */
+        * {
+            border-radius: 0 !important;
+        }
+
+        /* Glitch effect for new record */
+        @keyframes pulse-border {
+            0% { border-color: theme('colors.primary'); box-shadow: inset 0 0 0 1px theme('colors.primary'); }
+            50% { border-color: theme('colors.outline-variant'); box-shadow: none; }
+            100% { border-color: theme('colors.primary'); box-shadow: inset 0 0 0 1px theme('colors.primary'); }
+        }
+        .new-record-pulse {
+            animation: pulse-border 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col md:flex-row antialiased selection:bg-primary selection:text-surface">
+<!-- TopAppBar (Mobile) -->
+<header class="md:hidden flex justify-between items-center w-full px-board-gutter bg-surface-container-lowest dark:bg-surface-container-lowest h-16 border-b-2 border-outline-variant top-0 z-50 fixed">
+<div class="font-display-header text-display-header text-primary dark:text-primary tracking-widest uppercase">
+            TETRA_OS
+        </div>
+<div class="flex gap-gap-md text-primary dark:text-primary">
+<span class="material-symbols-outlined hover:text-primary hover:bg-surface-container-highest p-1 transition-colors cursor-pointer" data-icon="volume_up">volume_up</span>
+<span class="material-symbols-outlined hover:text-primary hover:bg-surface-container-highest p-1 transition-colors cursor-pointer" data-icon="pause">pause</span>
+<span class="material-symbols-outlined hover:text-primary hover:bg-surface-container-highest p-1 transition-colors cursor-pointer" data-icon="refresh">refresh</span>
+</div>
+</header>
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex flex-col bg-surface-container-lowest dark:bg-surface-container-lowest h-screen w-64 border-r-2 border-outline-variant fixed left-0 top-0 py-board-gutter z-50 shadow-none">
+<!-- Header -->
+<div class="px-6 mb-12 flex flex-col gap-unit">
+<h1 class="font-display-header text-display-header text-primary dark:text-primary uppercase tracking-tighter">SUPERVISOR v1.0</h1>
+<p class="font-label-compact text-label-compact text-on-surface-variant uppercase">ROOT_ACCESS_GRANTED</p>
+</div>
+<!-- Navigation Tabs -->
+<ul class="flex flex-col gap-unit flex-grow">
+<!-- Active: OPERATIONAL (Game Context) -->
+<li class="group flex items-center gap-gap-sm py-3 cursor-pointer text-primary font-bold border-l-2 border-primary pl-4 bg-surface-container-high transition-transform active:scale-[0.99]">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+<span class="font-label-compact text-label-compact uppercase tracking-widest pt-1">OPERATIONAL</span>
+</li>
+<li class="group flex items-center gap-gap-sm py-3 cursor-pointer text-on-surface-variant opacity-60 pl-4 hover:opacity-100 hover:bg-surface-container-highest transition-colors duration-150">
+<span class="material-symbols-outlined" data-icon="query_stats">query_stats</span>
+<span class="font-label-compact text-label-compact uppercase tracking-widest pt-1">ANALYTICS</span>
+</li>
+<li class="group flex items-center gap-gap-sm py-3 cursor-pointer text-on-surface-variant opacity-60 pl-4 hover:opacity-100 hover:bg-surface-container-highest transition-colors duration-150">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-compact text-label-compact uppercase tracking-widest pt-1">PROTOCOLS</span>
+</li>
+<li class="group flex items-center gap-gap-sm py-3 cursor-pointer text-on-surface-variant opacity-60 pl-4 hover:opacity-100 hover:bg-surface-container-highest transition-colors duration-150">
+<span class="material-symbols-outlined" data-icon="power_settings_new">power_settings_new</span>
+<span class="font-label-compact text-label-compact uppercase tracking-widest pt-1">SYSTEM</span>
+</li>
+</ul>
+<div class="px-6 mt-auto">
+<button class="w-full border-2 border-primary text-primary hover:bg-primary hover:text-surface-container-lowest transition-colors font-button-text text-button-text uppercase h-[44px] flex items-center justify-center tracking-wider">
+                INITIATE SESSION
+            </button>
+</div>
+</nav>
+<!-- Main Canvas (Game Over) -->
+<main class="flex-grow flex items-center justify-center p-container-padding md:p-board-gutter mt-16 md:mt-0 md:ml-64 relative z-10 bg-background/90 backdrop-blur-sm">
+<!-- Game Over Modal / Terminal Window -->
+<div class="w-full max-w-2xl bg-surface-container-lowest border-2 border-outline-variant flex flex-col shadow-[0_0_40px_rgba(0,0,0,0.8)] relative">
+<!-- Terminal Header bar -->
+<div class="h-8 border-b-2 border-outline-variant bg-surface-container-low flex items-center px-4 justify-between">
+<div class="flex gap-2">
+<div class="w-3 h-3 bg-outline-variant"></div>
+<div class="w-3 h-3 bg-outline-variant"></div>
+<div class="w-3 h-3 bg-outline-variant"></div>
+</div>
+<div class="font-label-compact text-label-compact text-on-surface-variant opacity-50">SYS.ERR.404.SEQ</div>
+</div>
+<div class="p-board-gutter md:p-gap-lg flex flex-col items-center text-center gap-gap-lg">
+<!-- Header -->
+<div class="space-y-unit">
+<div class="font-label-compact text-label-compact text-on-surface-variant uppercase tracking-[0.2em] mb-4">Critical System Failure</div>
+<h2 class="font-display-header text-display-header text-error md:text-[64px] md:leading-[1.0] tracking-tighter uppercase drop-shadow-[0_0_10px_rgba(255,180,171,0.3)]">
+                        GAME OVER
+                    </h2>
+</div>
+<!-- Main Data Payload -->
+<div class="w-full grid grid-cols-1 md:grid-cols-2 gap-gap-md mt-4">
+<!-- Primary Stat: Score -->
+<div class="col-span-1 md:col-span-2 border-2 border-primary bg-surface-container p-6 flex flex-col items-center gap-unit new-record-pulse relative overflow-hidden">
+<!-- High Score Indicator -->
+<div class="absolute top-0 right-0 bg-primary text-surface-container-lowest font-label-compact text-label-compact px-3 py-1 font-bold tracking-widest">
+                            NEW RECORD
+                        </div>
+<div class="font-label-compact text-label-compact text-on-surface-variant uppercase tracking-widest">FINAL SCORE</div>
+<div class="font-status-value text-[48px] md:text-[64px] leading-none text-primary mt-2">
+                            84,290
+                        </div>
+</div>
+<!-- Secondary Stat: Level -->
+<div class="border border-outline-variant bg-surface-container-low p-4 flex flex-col items-start gap-unit">
+<div class="font-label-compact text-label-compact text-on-surface-variant uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]" data-icon="layers">layers</span>
+                            LEVEL REACHED
+                        </div>
+<div class="font-status-value text-status-value text-primary mt-1">
+                            14
+                        </div>
+</div>
+<!-- Secondary Stat: Lines -->
+<div class="border border-outline-variant bg-surface-container-low p-4 flex flex-col items-start gap-unit">
+<div class="font-label-compact text-label-compact text-on-surface-variant uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]" data-icon="clear_all">clear_all</span>
+                            LINES CLEARED
+                        </div>
+<div class="font-status-value text-status-value text-primary mt-1">
+                            128
+                        </div>
+</div>
+</div>
+<!-- Action Controls -->
+<div class="w-full flex flex-col md:flex-row gap-gap-sm mt-8 border-t border-outline-variant pt-8">
+<button class="flex-1 h-[44px] bg-primary text-surface-container-lowest font-button-text text-button-text uppercase tracking-widest hover:bg-surface-tint transition-colors flex items-center justify-center gap-2 group border-2 border-primary outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background">
+<span class="material-symbols-outlined group-hover:rotate-180 transition-transform duration-500" data-icon="replay">replay</span>
+                        PLAY AGAIN
+                    </button>
+<button class="flex-1 h-[44px] border-2 border-outline-variant text-on-surface font-button-text text-button-text uppercase tracking-widest hover:border-primary hover:text-primary hover:bg-surface-container-high transition-colors flex items-center justify-center gap-2 outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background">
+<span class="material-symbols-outlined" data-icon="upload">upload</span>
+                        SUBMIT SCORE
+                    </button>
+<button class="flex-1 h-[44px] border-2 border-outline-variant text-on-surface font-button-text text-button-text uppercase tracking-widest hover:border-primary hover:text-primary hover:bg-surface-container-high transition-colors flex items-center justify-center gap-2 outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background md:max-w-[200px]">
+<span class="material-symbols-outlined" data-icon="exit_to_app">exit_to_app</span>
+                        MAIN MENU
+                    </button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

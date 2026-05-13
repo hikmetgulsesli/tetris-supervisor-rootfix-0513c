@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TETRA_OS // CONTROL MAPPING</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Grid overlay for technical feel */
+        .bg-grid-pattern {
+            background-image: 
+                linear-gradient(to right, #334155 1px, transparent 1px),
+                linear-gradient(to bottom, #334155 1px, transparent 1px);
+            background-size: 24px 24px;
+            background-position: center top;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#b9c7e0",
+                        "inverse-on-surface": "#313030",
+                        "on-tertiary-fixed-variant": "#494640",
+                        "secondary-fixed": "#d5e3fd",
+                        "outline": "#8e9193",
+                        "on-surface": "#e5e2e1",
+                        "on-secondary": "#233144",
+                        "inverse-surface": "#e5e2e1",
+                        "background": "#131313",
+                        "on-secondary-fixed-variant": "#3a485c",
+                        "on-primary-fixed-variant": "#444749",
+                        "on-tertiary-fixed": "#1d1b16",
+                        "primary-fixed": "#e0e3e5",
+                        "surface": "#131313",
+                        "on-secondary-container": "#abb9d2",
+                        "tertiary": "#ffffff",
+                        "surface-container": "#201f1f",
+                        "outline-variant": "#444749",
+                        "on-background": "#e5e2e1",
+                        "primary": "#ffffff",
+                        "error": "#ffb4ab",
+                        "primary-fixed-dim": "#c4c7c9",
+                        "on-error": "#690005",
+                        "inverse-primary": "#5c5f61",
+                        "surface-dim": "#131313",
+                        "on-primary-fixed": "#191c1e",
+                        "surface-tint": "#c4c7c9",
+                        "on-surface-variant": "#c4c7c9",
+                        "surface-container-high": "#2a2a2a",
+                        "tertiary-fixed": "#e7e2d9",
+                        "surface-container-low": "#1c1b1b",
+                        "on-tertiary-container": "#67645d",
+                        "tertiary-container": "#e7e2d9",
+                        "secondary-container": "#3c4a5e",
+                        "on-secondary-fixed": "#0d1c2f",
+                        "surface-bright": "#3a3939",
+                        "on-primary-container": "#626567",
+                        "surface-container-highest": "#353535",
+                        "on-tertiary": "#32302a",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "secondary": "#b9c7e0",
+                        "tertiary-fixed-dim": "#cbc6bd",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-container": "#e0e3e5",
+                        "on-primary": "#2d3133",
+                        "surface-variant": "#353535"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gap-sm": "8px",
+                        "unit": "4px",
+                        "board-gutter": "24px",
+                        "container-padding": "16px",
+                        "gap-lg": "32px",
+                        "touch-target": "44px",
+                        "gap-xs": "4px",
+                        "gap-md": "16px"
+                    },
+                    "fontFamily": {
+                        "button-text": ["Inter"],
+                        "label-compact": ["JetBrains Mono"],
+                        "body-standard": ["Inter"],
+                        "status-value": ["JetBrains Mono"],
+                        "display-header": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "button-text": ["14px", { "lineHeight": "1.0", "fontWeight": "600" }],
+                        "label-compact": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                        "body-standard": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "status-value": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "display-header": ["32px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface-container-lowest text-on-surface min-h-screen flex items-center justify-center p-board-gutter overflow-hidden relative">
+<!-- Ambient background element -->
+<div class="absolute inset-0 opacity-10 bg-grid-pattern pointer-events-none"></div>
+<!-- Modal Container -->
+<div class="relative w-full max-w-5xl bg-surface border-2 border-outline-variant shadow-[0_0_40px_rgba(0,0,0,0.8)] flex flex-col z-10">
+<!-- Header -->
+<header class="px-container-padding py-gap-md border-b-2 border-outline-variant bg-surface-container-low flex items-start justify-between">
+<div>
+<h1 class="font-display-header text-display-header text-primary tracking-widest uppercase m-0">CONTROL_MATRIX</h1>
+<p class="font-label-compact text-label-compact text-on-surface-variant mt-2 uppercase">System Telemetry // Input Configuration</p>
+</div>
+<button class="w-touch-target h-touch-target flex items-center justify-center border border-outline-variant text-on-surface-variant hover:text-primary hover:border-primary hover:bg-surface-container-highest transition-colors group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">close</span>
+</button>
+</header>
+<!-- Content Body -->
+<div class="p-gap-lg grid grid-cols-1 lg:grid-cols-2 gap-gap-lg bg-surface">
+<!-- Keyboard Controls -->
+<div class="flex flex-col gap-gap-md">
+<div class="flex items-center gap-gap-sm pb-gap-sm border-b border-surface-variant">
+<span class="material-symbols-outlined text-secondary">keyboard</span>
+<h2 class="font-label-compact text-label-compact text-secondary uppercase tracking-widest">Physical Interface</h2>
+</div>
+<div class="flex flex-col gap-unit">
+<!-- Control Row -->
+<div class="flex items-center justify-between p-gap-sm hover:bg-surface-container transition-colors border border-transparent hover:border-surface-variant">
+<span class="font-body-standard text-body-standard text-on-surface">Translate Lateral</span>
+<div class="flex gap-gap-xs">
+<kbd class="flex items-center justify-center h-8 min-w-[32px] px-2 bg-surface-container-high border border-outline text-primary font-label-compact text-label-compact rounded-sm shadow-[0_2px_0_0_#444749]">←</kbd>
+<kbd class="flex items-center justify-center h-8 min-w-[32px] px-2 bg-surface-container-high border border-outline text-primary font-label-compact text-label-compact rounded-sm shadow-[0_2px_0_0_#444749]">→</kbd>
+</div>
+</div>
+<!-- Control Row -->
+<div class="flex items-center justify-between p-gap-sm hover:bg-surface-container transition-colors border border-transparent hover:border-surface-variant">
+<span class="font-body-standard text-body-standard text-on-surface">Rotate Clockwise</span>
+<kbd class="flex items-center justify-center h-8 min-w-[32px] px-2 bg-surface-container-high border border-outline text-primary font-label-compact text-label-compact rounded-sm shadow-[0_2px_0_0_#444749]">↑</kbd>
+</div>
+<!-- Control Row -->
+<div class="flex items-center justify-between p-gap-sm hover:bg-surface-container transition-colors border border-transparent hover:border-surface-variant">
+<span class="font-body-standard text-body-standard text-on-surface">Rotate Counter-Clockwise</span>
+<kbd class="flex items-center justify-center h-8 min-w-[32px] px-2 bg-surface-container-high border border-outline text-primary font-label-compact text-label-compact rounded-sm shadow-[0_2px_0_0_#444749]">Z</kbd>
+</div>
+<!-- Control Row -->
+<div class="flex items-center justify-between p-gap-sm hover:bg-surface-container transition-colors border border-transparent hover:border-surface-variant">
+<span class="font-body-standard text-body-standard text-on-surface text-error">Hard Drop (Commit)</span>
+<kbd class="flex items-center justify-center h-8 min-w-[80px] px-4 bg-surface-container-high border border-error text-error font-label-compact text-label-compact rounded-sm shadow-[0_2px_0_0_#93000a]">SPACE</kbd>
+</div>
+<!-- Control Row -->
+<div class="flex items-center justify-between p-gap-sm hover:bg-surface-container transition-colors border border-transparent hover:border-surface-variant">
+<span class="font-body-standard text-body-standard text-on-surface">Soft Drop (Accelerate)</span>
+<kbd class="flex items-center justify-center h-8 min-w-[32px] px-2 bg-surface-container-high border border-outline text-primary font-label-compact text-label-compact rounded-sm shadow-[0_2px_0_0_#444749]">↓</kbd>
+</div>
+<!-- Control Row -->
+<div class="flex items-center justify-between p-gap-sm hover:bg-surface-container transition-colors border border-transparent hover:border-surface-variant">
+<span class="font-body-standard text-body-standard text-on-surface text-secondary">Hold / Swap Matrix</span>
+<kbd class="flex items-center justify-center h-8 min-w-[32px] px-2 bg-surface-container-high border border-secondary text-secondary font-label-compact text-label-compact rounded-sm shadow-[0_2px_0_0_#b9c7e0]">C</kbd>
+</div>
+</div>
+</div>
+<!-- Touch Controls -->
+<div class="flex flex-col gap-gap-md border-t lg:border-t-0 lg:border-l border-outline-variant pt-gap-md lg:pt-0 lg:pl-gap-md">
+<div class="flex items-center gap-gap-sm pb-gap-sm border-b border-surface-variant">
+<span class="material-symbols-outlined text-secondary">touch_app</span>
+<h2 class="font-label-compact text-label-compact text-secondary uppercase tracking-widest">Haptic Telemetry</h2>
+</div>
+<div class="flex-1 flex flex-col items-center justify-center p-gap-md bg-surface-container-low border border-outline-variant relative overflow-hidden">
+<!-- Decorative scanner line -->
+<div class="absolute top-0 left-0 w-full h-[1px] bg-secondary/30 shadow-[0_0_10px_#b9c7e0]"></div>
+<!-- Mobile Wireframe Representation -->
+<div class="w-full max-w-[280px] aspect-[9/16] border-2 border-outline rounded-xl p-2 grid grid-cols-2 grid-rows-4 gap-2 bg-surface-container-lowest relative shadow-[inset_0_0_20px_rgba(0,0,0,0.5)]">
+<!-- Top HUD Area (Decorative) -->
+<div class="col-span-2 row-span-1 flex items-start justify-between px-2 pt-1 opacity-50">
+<span class="font-label-compact text-[8px] text-on-surface-variant">SCORE: 0000</span>
+<span class="font-label-compact text-[8px] text-on-surface-variant">LVL: 01</span>
+</div>
+<!-- Tap Rotate Area -->
+<div class="col-span-2 row-span-1 border border-dashed border-outline-variant bg-surface-container flex flex-col items-center justify-center gap-1 hover:bg-surface-container-high hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary text-[20px]">rotate_right</span>
+<span class="font-label-compact text-[10px] text-primary tracking-widest uppercase">Tap: Rotate</span>
+</div>
+<!-- Left / Right Tap Areas -->
+<div class="col-span-1 row-span-1 border border-dashed border-outline-variant bg-surface-container flex flex-col items-center justify-center gap-1 hover:bg-surface-container-high hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-on-surface text-[20px]">keyboard_double_arrow_left</span>
+<span class="font-label-compact text-[10px] text-on-surface tracking-widest uppercase">Tap L</span>
+</div>
+<div class="col-span-1 row-span-1 border border-dashed border-outline-variant bg-surface-container flex flex-col items-center justify-center gap-1 hover:bg-surface-container-high hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-on-surface text-[20px]">keyboard_double_arrow_right</span>
+<span class="font-label-compact text-[10px] text-on-surface tracking-widest uppercase">Tap R</span>
+</div>
+<!-- Swipe Down Area -->
+<div class="col-span-2 row-span-1 border border-dashed border-error/50 bg-error-container/10 flex flex-col items-center justify-center gap-1 hover:bg-error-container/30 hover:border-error transition-colors cursor-default">
+<span class="material-symbols-outlined text-error text-[20px]">swipe_down</span>
+<span class="font-label-compact text-[10px] text-error tracking-widest uppercase">Swipe Down: Drop</span>
+</div>
+<!-- Overlaying Hold Button -->
+<div class="absolute top-4 left-4 w-10 h-10 border border-secondary bg-surface-container-highest flex items-center justify-center rounded shadow-[0_0_10px_rgba(0,0,0,0.5)]">
+<span class="font-label-compact text-[8px] text-secondary absolute -top-3 left-0">HOLD</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">swap_horiz</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<footer class="px-container-padding py-gap-md border-t-2 border-outline-variant bg-surface-container-lowest flex items-center justify-between">
+<div class="flex items-center gap-2 text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span class="font-label-compact text-[10px] uppercase">Telemetry sync complete. Ready for operation.</span>
+</div>
+<button class="px-8 py-3 border border-primary text-primary font-button-text text-button-text uppercase tracking-widest hover:bg-primary hover:text-surface-container-lowest transition-colors flex items-center gap-2 group">
+                ACKNOWLEDGE
+                <kbd class="font-label-compact text-[10px] px-1 border border-primary/50 group-hover:border-surface-container-lowest/50 rounded-sm ml-2">ESC</kbd>
+</button>
+</footer>
+</div>
+</body></html>

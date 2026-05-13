@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TETRA_OS - Supervisor Override</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#b9c7e0",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary-fixed-variant": "#494640",
+                    "secondary-fixed": "#d5e3fd",
+                    "outline": "#8e9193",
+                    "on-surface": "#e5e2e1",
+                    "on-secondary": "#233144",
+                    "inverse-surface": "#e5e2e1",
+                    "background": "#131313",
+                    "on-secondary-fixed-variant": "#3a485c",
+                    "on-primary-fixed-variant": "#444749",
+                    "on-tertiary-fixed": "#1d1b16",
+                    "primary-fixed": "#e0e3e5",
+                    "surface": "#131313",
+                    "on-secondary-container": "#abb9d2",
+                    "tertiary": "#ffffff",
+                    "surface-container": "#201f1f",
+                    "outline-variant": "#444749",
+                    "on-background": "#e5e2e1",
+                    "primary": "#ffffff",
+                    "error": "#ffb4ab",
+                    "primary-fixed-dim": "#c4c7c9",
+                    "on-error": "#690005",
+                    "inverse-primary": "#5c5f61",
+                    "surface-dim": "#131313",
+                    "on-primary-fixed": "#191c1e",
+                    "surface-tint": "#c4c7c9",
+                    "on-surface-variant": "#c4c7c9",
+                    "surface-container-high": "#2a2a2a",
+                    "tertiary-fixed": "#e7e2d9",
+                    "surface-container-low": "#1c1b1b",
+                    "on-tertiary-container": "#67645d",
+                    "tertiary-container": "#e7e2d9",
+                    "secondary-container": "#3c4a5e",
+                    "on-secondary-fixed": "#0d1c2f",
+                    "surface-bright": "#3a3939",
+                    "on-primary-container": "#626567",
+                    "surface-container-highest": "#353535",
+                    "on-tertiary": "#32302a",
+                    "error-container": "#93000a",
+                    "on-error-container": "#ffdad6",
+                    "secondary": "#b9c7e0",
+                    "tertiary-fixed-dim": "#cbc6bd",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-container": "#e0e3e5",
+                    "on-primary": "#2d3133",
+                    "surface-variant": "#353535"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gap-sm": "8px",
+                    "unit": "4px",
+                    "board-gutter": "24px",
+                    "container-padding": "16px",
+                    "gap-lg": "32px",
+                    "touch-target": "44px",
+                    "gap-xs": "4px",
+                    "gap-md": "16px"
+            },
+            "fontFamily": {
+                    "button-text": [
+                            "Inter"
+                    ],
+                    "label-compact": [
+                            "JetBrains Mono"
+                    ],
+                    "body-standard": [
+                            "Inter"
+                    ],
+                    "status-value": [
+                            "JetBrains Mono"
+                    ],
+                    "display-header": [
+                            "Space Grotesk"
+                    ]
+            },
+            "fontSize": {
+                    "button-text": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-compact": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-standard": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "status-value": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-header": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+        },
+      }
+    </script>
+<style>
+        .grid-bg {
+            background-image: 
+                linear-gradient(to right, #334155 1px, transparent 1px),
+                linear-gradient(to bottom, #334155 1px, transparent 1px);
+            background-size: 10% 5%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col md:flex-row overflow-hidden font-body-standard">
+<!-- SideNavBar (Permanent Desktop) -->
+<nav class="hidden md:flex flex-col py-board-gutter h-screen w-64 border-r-2 border-outline-variant bg-surface-container-lowest dark:bg-surface-container-lowest fixed left-0 top-0 z-50">
+<div class="px-4 mb-8">
+<h1 class="font-display-header text-display-header text-primary dark:text-primary uppercase tracking-tighter">TETRA_OS</h1>
+</div>
+<div class="px-4 mb-12 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full border border-outline-variant bg-surface-container overflow-hidden">
+<img alt="Supervisor Profile" class="w-full h-full object-cover" data-alt="A clinical, high-contrast portrait of a supervisor in a dark, cyberpunk operational environment. Sharp lighting emphasizes focus and precision. The aesthetic matches a technical terminal interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPF4rB8S8RI9xw4zzXaAuo3ETt_gnZXKuuT46kyu_awGtn9mmnV57AtDDyqn5Hl0KtksazKxHm1JnN5j1mpKLJuOqmTB4jnLB4-2DrGMrJyT8IMjNG46v_f6UlISXImSAW2JNtcMKJaLB-rlJJ5MOs_WuenbdAmnuE-UQVdypQwtbvr9YIxdaWl-K7mVdhC6Th1j5IR2lASirlUnCZ1QTeowHRq6AeFyEAJBh7GODABPd3xiVIYoP41NpuPKZQcGiVYTBIvdNYkK8"/>
+</div>
+<div>
+<div class="font-button-text text-button-text text-primary">SUPERVISOR v1.0</div>
+<div class="font-label-compact text-label-compact text-on-surface-variant mt-1">ROOT_ACCESS_GRANTED</div>
+</div>
+</div>
+<ul class="flex-1 flex flex-col gap-2">
+<li class="h-12 flex items-center text-primary font-bold border-l-2 border-primary pl-4 bg-surface-container-high">
+<span class="material-symbols-outlined mr-3" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<span class="font-label-compact text-label-compact">OPERATIONAL</span>
+</li>
+<li class="h-12 flex items-center text-on-surface-variant opacity-60 pl-4 hover:opacity-100 hover:bg-surface-container-highest transition-colors duration-150">
+<span class="material-symbols-outlined mr-3">query_stats</span>
+<span class="font-label-compact text-label-compact">ANALYTICS</span>
+</li>
+<li class="h-12 flex items-center text-on-surface-variant opacity-60 pl-4 hover:opacity-100 hover:bg-surface-container-highest transition-colors duration-150">
+<span class="material-symbols-outlined mr-3">settings</span>
+<span class="font-label-compact text-label-compact">PROTOCOLS</span>
+</li>
+<li class="h-12 flex items-center text-on-surface-variant opacity-60 pl-4 hover:opacity-100 hover:bg-surface-container-highest transition-colors duration-150">
+<span class="material-symbols-outlined mr-3">power_settings_new</span>
+<span class="font-label-compact text-label-compact">SYSTEM</span>
+</li>
+</ul>
+<div class="px-4 mt-auto">
+<button class="w-full h-12 border border-primary text-primary font-button-text text-button-text uppercase hover:bg-primary hover:text-background transition-colors duration-200">
+                INITIATE SESSION
+            </button>
+</div>
+</nav>
+<!-- TopAppBar (Mobile) -->
+<header class="md:hidden flex justify-between items-center w-full px-board-gutter docked full-width top-0 h-16 border-b-2 border-outline-variant bg-surface-container-lowest dark:bg-surface-container-lowest z-50">
+<div class="font-display-header text-display-header text-primary dark:text-primary tracking-widest">TETRA_OS</div>
+<div class="flex gap-4">
+<button class="text-on-surface-variant hover:text-primary hover:bg-surface-container-highest w-10 h-10 flex items-center justify-center rounded">
+<span class="material-symbols-outlined">volume_up</span>
+</button>
+<button class="text-primary border-b-2 border-primary pb-1 w-10 h-10 flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">pause</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary hover:bg-surface-container-highest w-10 h-10 flex items-center justify-center rounded">
+<span class="material-symbols-outlined">refresh</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-64 relative flex flex-col md:flex-row items-center justify-center p-container-padding gap-board-gutter overflow-y-auto">
+<!-- Left HUD (Mobile Top) -->
+<div class="w-full md:w-48 flex flex-row md:flex-col gap-gap-md justify-between md:justify-start order-2 md:order-1">
+<!-- Hold Panel -->
+<div class="bg-surface-container-low border border-outline-variant p-4 w-32 md:w-full h-32 flex flex-col relative group">
+<span class="font-label-compact text-label-compact text-on-surface-variant absolute top-2 left-2">HOLD</span>
+<div class="flex-1 flex items-center justify-center">
+<!-- T-Piece representation -->
+<div class="grid grid-cols-3 gap-1">
+<div class="w-4 h-4"></div>
+<div class="w-4 h-4 bg-tertiary border border-background shadow-[inset_0_0_8px_rgba(255,255,255,0.5)]"></div>
+<div class="w-4 h-4"></div>
+<div class="w-4 h-4 bg-tertiary border border-background shadow-[inset_0_0_8px_rgba(255,255,255,0.5)]"></div>
+<div class="w-4 h-4 bg-tertiary border border-background shadow-[inset_0_0_8px_rgba(255,255,255,0.5)]"></div>
+<div class="w-4 h-4 bg-tertiary border border-background shadow-[inset_0_0_8px_rgba(255,255,255,0.5)]"></div>
+</div>
+</div>
+</div>
+<!-- Stats Panel -->
+<div class="bg-surface-container-low border border-outline-variant p-4 flex flex-col gap-4 hidden md:flex">
+<div>
+<div class="font-label-compact text-label-compact text-on-surface-variant mb-1">SCORE</div>
+<div class="font-status-value text-status-value text-primary tracking-wider">042,890</div>
+</div>
+<div class="h-px bg-outline-variant w-full"></div>
+<div>
+<div class="font-label-compact text-label-compact text-on-surface-variant mb-1">LEVEL</div>
+<div class="font-status-value text-status-value text-secondary tracking-wider">08</div>
+</div>
+<div class="h-px bg-outline-variant w-full"></div>
+<div>
+<div class="font-label-compact text-label-compact text-on-surface-variant mb-1">LINES</div>
+<div class="font-status-value text-status-value text-primary tracking-wider">084</div>
+</div>
+</div>
+</div>
+<!-- Central Matrix -->
+<div class="order-1 md:order-2 flex flex-col items-center">
+<div class="bg-[#111827] border-2 border-outline-variant w-[280px] h-[560px] md:w-[320px] md:h-[640px] relative grid-bg overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.5)]">
+<!-- Falling Piece (L-Piece) -->
+<div class="absolute top-[20%] left-[40%] grid grid-cols-2 gap-[1px] w-[20%] h-[15%]">
+<div class="w-full h-full bg-[#f97316] border border-[#ffedd5] shadow-[inset_0_0_10px_rgba(255,255,255,0.4)]"></div>
+<div class="w-full h-full"></div>
+<div class="w-full h-full bg-[#f97316] border border-[#ffedd5] shadow-[inset_0_0_10px_rgba(255,255,255,0.4)]"></div>
+<div class="w-full h-full"></div>
+<div class="w-full h-full bg-[#f97316] border border-[#ffedd5] shadow-[inset_0_0_10px_rgba(255,255,255,0.4)]"></div>
+<div class="w-full h-full bg-[#f97316] border border-[#ffedd5] shadow-[inset_0_0_10px_rgba(255,255,255,0.4)]"></div>
+</div>
+<!-- Stacked Pieces at bottom -->
+<div class="absolute bottom-0 w-full h-[20%] border-t border-[#334155] bg-opacity-20 bg-primary">
+<!-- Abstract representation of placed blocks -->
+<div class="absolute bottom-0 left-0 w-[30%] h-[50%] bg-[#3b82f6] border border-[#dbeafe] opacity-80"></div>
+<div class="absolute bottom-0 left-[30%] w-[40%] h-[25%] bg-[#10b981] border border-[#d1fae5] opacity-80"></div>
+<div class="absolute bottom-0 right-[10%] w-[20%] h-[75%] bg-[#eab308] border border-[#fef08a] opacity-80"></div>
+</div>
+<!-- Grid Overlay for emphasis -->
+<div class="absolute inset-0 pointer-events-none grid grid-cols-10 grid-rows-20">
+<!-- Empty cells to force grid structure if needed -->
+</div>
+</div>
+<!-- Mobile Controls (Visible only on small screens) -->
+<div class="md:hidden mt-6 flex justify-between w-full max-w-[280px]">
+<div class="flex gap-2">
+<button class="w-14 h-14 border border-outline-variant bg-surface-container flex items-center justify-center rounded active:bg-primary active:text-background text-primary">
+<span class="material-symbols-outlined">arrow_left</span>
+</button>
+<button class="w-14 h-14 border border-outline-variant bg-surface-container flex items-center justify-center rounded active:bg-primary active:text-background text-primary">
+<span class="material-symbols-outlined">arrow_right</span>
+</button>
+</div>
+<div class="flex gap-2">
+<button class="w-14 h-14 border border-outline-variant bg-surface-container flex items-center justify-center rounded active:bg-primary active:text-background text-primary">
+<span class="material-symbols-outlined">rotate_right</span>
+</button>
+<button class="w-14 h-14 border border-outline-variant bg-surface-container flex items-center justify-center rounded active:bg-primary active:text-background text-primary">
+<span class="material-symbols-outlined">keyboard_double_arrow_down</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Right HUD (Mobile Bottom) -->
+<div class="w-full md:w-48 flex flex-row md:flex-col gap-gap-md justify-between md:justify-start order-3 md:order-3">
+<!-- Next Panel -->
+<div class="bg-surface-container-low border border-outline-variant p-4 w-32 md:w-full h-48 flex flex-col relative">
+<span class="font-label-compact text-label-compact text-on-surface-variant absolute top-2 left-2">NEXT</span>
+<div class="flex-1 flex flex-col items-center justify-center gap-4">
+<!-- Next Piece 1 (I-Piece) -->
+<div class="grid grid-cols-4 gap-1">
+<div class="w-4 h-4 bg-[#06b6d4] border border-background shadow-[inset_0_0_8px_rgba(255,255,255,0.5)]"></div>
+<div class="w-4 h-4 bg-[#06b6d4] border border-background shadow-[inset_0_0_8px_rgba(255,255,255,0.5)]"></div>
+<div class="w-4 h-4 bg-[#06b6d4] border border-background shadow-[inset_0_0_8px_rgba(255,255,255,0.5)]"></div>
+<div class="w-4 h-4 bg-[#06b6d4] border border-background shadow-[inset_0_0_8px_rgba(255,255,255,0.5)]"></div>
+</div>
+<!-- Next Piece 2 (O-Piece) opacity reduced -->
+<div class="grid grid-cols-2 gap-1 opacity-50">
+<div class="w-3 h-3 bg-[#eab308] border border-background"></div>
+<div class="w-3 h-3 bg-[#eab308] border border-background"></div>
+<div class="w-3 h-3 bg-[#eab308] border border-background"></div>
+<div class="w-3 h-3 bg-[#eab308] border border-background"></div>
+</div>
+</div>
+</div>
+<!-- Mobile Stats Panel (Visible only on small screens) -->
+<div class="md:hidden flex-1 flex items-center justify-around bg-surface-container-low border border-outline-variant p-2">
+<div class="text-center">
+<div class="font-label-compact text-label-compact text-on-surface-variant text-[10px]">SCORE</div>
+<div class="font-status-value text-status-value text-primary text-lg">042K</div>
+</div>
+<div class="text-center">
+<div class="font-label-compact text-label-compact text-on-surface-variant text-[10px]">LVL</div>
+<div class="font-status-value text-status-value text-secondary text-lg">08</div>
+</div>
+</div>
+<!-- Desktop Controls Info -->
+<div class="hidden md:flex flex-col gap-2 mt-auto">
+<div class="bg-surface-container border border-outline-variant p-3 flex items-center justify-between">
+<span class="font-label-compact text-label-compact text-on-surface-variant">PAUSE</span>
+<kbd class="font-label-compact text-label-compact text-primary bg-background px-2 py-1 border border-outline-variant rounded">ESC</kbd>
+</div>
+<div class="bg-surface-container border border-outline-variant p-3 flex items-center justify-between">
+<span class="font-label-compact text-label-compact text-on-surface-variant">HARD DROP</span>
+<kbd class="font-label-compact text-label-compact text-primary bg-background px-2 py-1 border border-outline-variant rounded">SPACE</kbd>
+</div>
+</div>
+</div>
+</main>
+</body></html>

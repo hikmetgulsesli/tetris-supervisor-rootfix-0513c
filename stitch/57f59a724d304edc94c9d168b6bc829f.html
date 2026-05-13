@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tetris Supervisor - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#b9c7e0",
+                        "inverse-on-surface": "#313030",
+                        "on-tertiary-fixed-variant": "#494640",
+                        "secondary-fixed": "#d5e3fd",
+                        "outline": "#8e9193",
+                        "on-surface": "#e5e2e1",
+                        "on-secondary": "#233144",
+                        "inverse-surface": "#e5e2e1",
+                        "background": "#131313",
+                        "on-secondary-fixed-variant": "#3a485c",
+                        "on-primary-fixed-variant": "#444749",
+                        "on-tertiary-fixed": "#1d1b16",
+                        "primary-fixed": "#e0e3e5",
+                        "surface": "#131313",
+                        "on-secondary-container": "#abb9d2",
+                        "tertiary": "#ffffff",
+                        "surface-container": "#201f1f",
+                        "outline-variant": "#444749",
+                        "on-background": "#e5e2e1",
+                        "primary": "#ffffff",
+                        "error": "#ffb4ab",
+                        "primary-fixed-dim": "#c4c7c9",
+                        "on-error": "#690005",
+                        "inverse-primary": "#5c5f61",
+                        "surface-dim": "#131313",
+                        "on-primary-fixed": "#191c1e",
+                        "surface-tint": "#c4c7c9",
+                        "on-surface-variant": "#c4c7c9",
+                        "surface-container-high": "#2a2a2a",
+                        "tertiary-fixed": "#e7e2d9",
+                        "surface-container-low": "#1c1b1b",
+                        "on-tertiary-container": "#67645d",
+                        "tertiary-container": "#e7e2d9",
+                        "secondary-container": "#3c4a5e",
+                        "on-secondary-fixed": "#0d1c2f",
+                        "surface-bright": "#3a3939",
+                        "on-primary-container": "#626567",
+                        "surface-container-highest": "#353535",
+                        "on-tertiary": "#32302a",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "secondary": "#b9c7e0",
+                        "tertiary-fixed-dim": "#cbc6bd",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-container": "#e0e3e5",
+                        "on-primary": "#2d3133",
+                        "surface-variant": "#353535"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gap-sm": "8px",
+                        "unit": "4px",
+                        "board-gutter": "24px",
+                        "container-padding": "16px",
+                        "gap-lg": "32px",
+                        "touch-target": "44px",
+                        "gap-xs": "4px",
+                        "gap-md": "16px"
+                    },
+                    "fontFamily": {
+                        "button-text": ["Inter"],
+                        "label-compact": ["JetBrains Mono"],
+                        "body-standard": ["Inter"],
+                        "status-value": ["JetBrains Mono"],
+                        "display-header": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "button-text": ["14px", { "lineHeight": "1.0", "fontWeight": "600" }],
+                        "label-compact": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                        "body-standard": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "status-value": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "display-header": ["32px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Custom styles to enforce the "Supervisor" aesthetic */
+        body { background-color: #0F172A; } /* Level 0 - Background */
+        .surface-layer { background-color: #111827; border: 1px solid #334155; } /* Level 1 - Surface */
+        .focus-ring:focus-within { outline: 2px solid #F8FAFC; outline-offset: 2px; }
+        
+        /* Range slider styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            width: 100%;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 16px;
+            width: 8px;
+            background: #ffffff;
+            cursor: pointer;
+            border-radius: 0;
+            margin-top: -6px;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: #334155;
+            border-radius: 0;
+        }
+        input[type=range]:focus { outline: none; }
+        input[type=range]:focus::-webkit-slider-runnable-track { background: #444749; }
+        
+        /* Toggle styling */
+        .toggle-checkbox:checked { right: 0; border-color: #ffffff; }
+        .toggle-checkbox:checked + .toggle-label { background-color: #ffffff; }
+        .toggle-checkbox:checked + .toggle-label:after { transform: translateX(100%); border-color: white; background-color: #111827;}
+        .toggle-label { width: 44px; height: 24px; background-color: #334155; border-radius: 9999px; position: relative; cursor: pointer; transition: background-color .3s; }
+        .toggle-label:after { content: ''; position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; background-color: #8e9193; border-radius: 9999px; transition: transform .3s; }
+    </style>
+</head>
+<body class="bg-[#0F172A] text-on-surface font-body-standard min-h-screen flex flex-col antialiased selection:bg-primary selection:text-surface-container-lowest">
+<!-- Header / Back Navigation -->
+<header class="w-full flex justify-between items-center px-board-gutter h-16 border-b-2 border-outline-variant bg-[#111827]">
+<div class="flex items-center gap-4">
+<!-- Back Button - Task-focused screen, implies departure from main flow -->
+<button class="h-touch-target w-touch-target flex items-center justify-center border border-outline-variant hover:bg-surface-container-highest transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-[#111827]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-display-header text-display-header text-primary tracking-widest uppercase">SYS_CONFIG</h1>
+</div>
+<div class="font-label-compact text-label-compact text-on-surface-variant bg-[#334155] px-2 py-1">
+            v1.0.4
+        </div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow p-board-gutter overflow-y-auto">
+<div class="max-w-3xl mx-auto space-y-8">
+<!-- Audio Section -->
+<section class="surface-layer p-6 relative">
+<div class="absolute top-0 right-0 bg-[#334155] text-primary font-label-compact text-label-compact px-2 py-1 border-b border-l border-[#334155]">AUDIO_PROTOCOLS</div>
+<h2 class="font-display-header text-[24px] text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">volume_up</span> AUDIO
+                </h2>
+<div class="space-y-6">
+<div class="focus-ring p-2 -mx-2 rounded">
+<div class="flex justify-between items-center mb-2">
+<label class="font-label-compact text-label-compact text-on-surface uppercase">Master Volume</label>
+<span class="font-status-value text-status-value text-primary">85%</span>
+</div>
+<input class="w-full" max="100" min="0" type="range" value="85"/>
+</div>
+<div class="focus-ring p-2 -mx-2 rounded">
+<div class="flex justify-between items-center mb-2">
+<label class="font-label-compact text-label-compact text-on-surface uppercase">SFX Volume</label>
+<span class="font-status-value text-status-value text-primary">100%</span>
+</div>
+<input class="w-full" max="100" min="0" type="range" value="100"/>
+</div>
+<div class="focus-ring p-2 -mx-2 rounded">
+<div class="flex justify-between items-center mb-2">
+<label class="font-label-compact text-label-compact text-on-surface uppercase">Music Volume</label>
+<span class="font-status-value text-status-value text-primary">60%</span>
+</div>
+<input class="w-full" max="100" min="0" type="range" value="60"/>
+</div>
+</div>
+</section>
+<!-- Gameplay Section -->
+<section class="surface-layer p-6 relative">
+<div class="absolute top-0 right-0 bg-[#334155] text-primary font-label-compact text-label-compact px-2 py-1 border-b border-l border-[#334155]">GAME_LOGIC</div>
+<h2 class="font-display-header text-[24px] text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">sports_esports</span> GAMEPLAY
+                </h2>
+<div class="space-y-6">
+<div class="flex justify-between items-center focus-ring p-2 -mx-2 rounded">
+<div>
+<label class="font-label-compact text-label-compact text-on-surface block uppercase mb-1">Starting Level</label>
+<span class="text-sm text-on-surface-variant">Initial descent velocity</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="h-8 w-8 border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest focus:outline-none focus:ring-2 focus:ring-primary"><span class="material-symbols-outlined text-sm">remove</span></button>
+<span class="font-status-value text-status-value w-8 text-center text-primary">01</span>
+<button class="h-8 w-8 border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest focus:outline-none focus:ring-2 focus:ring-primary"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+</div>
+<div class="flex justify-between items-center focus-ring p-2 -mx-2 rounded">
+<div>
+<label class="font-label-compact text-label-compact text-on-surface block uppercase mb-1">Ghost Piece</label>
+<span class="text-sm text-on-surface-variant">Display landing trajectory prediction</span>
+</div>
+<div class="relative inline-block w-11 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 opacity-0" id="ghost_toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-[#334155] cursor-pointer" for="ghost_toggle"></label>
+</div>
+</div>
+</div>
+</section>
+<!-- Controls Section -->
+<section class="surface-layer p-6 relative">
+<div class="absolute top-0 right-0 bg-[#334155] text-primary font-label-compact text-label-compact px-2 py-1 border-b border-l border-[#334155]">INPUT_MAP</div>
+<h2 class="font-display-header text-[24px] text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">keyboard</span> CONTROLS
+                </h2>
+<div class="space-y-6">
+<div class="focus-ring p-2 -mx-2 rounded">
+<div class="flex justify-between items-center mb-2">
+<label class="font-label-compact text-label-compact text-on-surface uppercase">Input Sensitivity (DAS)</label>
+<span class="font-status-value text-[16px] text-primary">133ms</span>
+</div>
+<input class="w-full" max="300" min="50" type="range" value="133"/>
+</div>
+<div class="border border-[#334155] p-4">
+<h3 class="font-label-compact text-label-compact text-on-surface-variant mb-4 uppercase">Key Bindings</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex justify-between items-center p-2 border-b border-[#334155]">
+<span class="font-body-standard text-on-surface">Move Left</span>
+<button class="px-4 py-1 border border-outline-variant font-label-compact text-label-compact hover:bg-primary hover:text-surface-container-lowest transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-[#111827]">ARROW LEFT</button>
+</div>
+<div class="flex justify-between items-center p-2 border-b border-[#334155]">
+<span class="font-body-standard text-on-surface">Move Right</span>
+<button class="px-4 py-1 border border-outline-variant font-label-compact text-label-compact hover:bg-primary hover:text-surface-container-lowest transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-[#111827]">ARROW RIGHT</button>
+</div>
+<div class="flex justify-between items-center p-2 border-b border-[#334155]">
+<span class="font-body-standard text-on-surface">Soft Drop</span>
+<button class="px-4 py-1 border border-outline-variant font-label-compact text-label-compact hover:bg-primary hover:text-surface-container-lowest transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-[#111827]">ARROW DOWN</button>
+</div>
+<div class="flex justify-between items-center p-2 border-b border-[#334155]">
+<span class="font-body-standard text-on-surface">Hard Drop</span>
+<button class="px-4 py-1 border border-outline-variant font-label-compact text-label-compact hover:bg-primary hover:text-surface-container-lowest transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-[#111827]">SPACE</button>
+</div>
+<div class="flex justify-between items-center p-2 border-b border-[#334155]">
+<span class="font-body-standard text-on-surface">Rotate CW</span>
+<button class="px-4 py-1 border border-outline-variant font-label-compact text-label-compact hover:bg-primary hover:text-surface-container-lowest transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-[#111827]">ARROW UP</button>
+</div>
+<div class="flex justify-between items-center p-2 border-b border-[#334155]">
+<span class="font-body-standard text-on-surface">Hold Piece</span>
+<button class="px-4 py-1 border border-outline-variant font-label-compact text-label-compact hover:bg-primary hover:text-surface-container-lowest transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-[#111827]">C</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Action Buttons -->
+<div class="flex justify-end gap-4 pt-4">
+<button class="h-touch-target px-8 border border-outline-variant font-button-text text-button-text text-on-surface hover:bg-surface-container-highest transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-[#0F172A]">
+                    RESET TO DEFAULTS
+                </button>
+<button class="h-touch-target px-8 border border-primary bg-primary text-[#0F172A] font-button-text text-button-text hover:bg-opacity-90 transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-[#0F172A]">
+                    APPLY CHANGES
+                </button>
+</div>
+</div>
+</main>
+</body></html>

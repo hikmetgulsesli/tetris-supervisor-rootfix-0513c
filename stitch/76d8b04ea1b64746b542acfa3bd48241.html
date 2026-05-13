@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TETRIS SUPERVISOR v1.0</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#b9c7e0",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary-fixed-variant": "#494640",
+                    "secondary-fixed": "#d5e3fd",
+                    "outline": "#8e9193",
+                    "on-surface": "#e5e2e1",
+                    "on-secondary": "#233144",
+                    "inverse-surface": "#e5e2e1",
+                    "background": "#131313",
+                    "on-secondary-fixed-variant": "#3a485c",
+                    "on-primary-fixed-variant": "#444749",
+                    "on-tertiary-fixed": "#1d1b16",
+                    "primary-fixed": "#e0e3e5",
+                    "surface": "#131313",
+                    "on-secondary-container": "#abb9d2",
+                    "tertiary": "#ffffff",
+                    "surface-container": "#201f1f",
+                    "outline-variant": "#444749",
+                    "on-background": "#e5e2e1",
+                    "primary": "#ffffff",
+                    "error": "#ffb4ab",
+                    "primary-fixed-dim": "#c4c7c9",
+                    "on-error": "#690005",
+                    "inverse-primary": "#5c5f61",
+                    "surface-dim": "#131313",
+                    "on-primary-fixed": "#191c1e",
+                    "surface-tint": "#c4c7c9",
+                    "on-surface-variant": "#c4c7c9",
+                    "surface-container-high": "#2a2a2a",
+                    "tertiary-fixed": "#e7e2d9",
+                    "surface-container-low": "#1c1b1b",
+                    "on-tertiary-container": "#67645d",
+                    "tertiary-container": "#e7e2d9",
+                    "secondary-container": "#3c4a5e",
+                    "on-secondary-fixed": "#0d1c2f",
+                    "surface-bright": "#3a3939",
+                    "on-primary-container": "#626567",
+                    "surface-container-highest": "#353535",
+                    "on-tertiary": "#32302a",
+                    "error-container": "#93000a",
+                    "on-error-container": "#ffdad6",
+                    "secondary": "#b9c7e0",
+                    "tertiary-fixed-dim": "#cbc6bd",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-container": "#e0e3e5",
+                    "on-primary": "#2d3133",
+                    "surface-variant": "#353535"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gap-sm": "8px",
+                    "unit": "4px",
+                    "board-gutter": "24px",
+                    "container-padding": "16px",
+                    "gap-lg": "32px",
+                    "touch-target": "44px",
+                    "gap-xs": "4px",
+                    "gap-md": "16px"
+            },
+            "fontFamily": {
+                    "button-text": [
+                            "Inter"
+                    ],
+                    "label-compact": [
+                            "JetBrains Mono"
+                    ],
+                    "body-standard": [
+                            "Inter"
+                    ],
+                    "status-value": [
+                            "JetBrains Mono"
+                    ],
+                    "display-header": [
+                            "Space Grotesk"
+                    ]
+            },
+            "fontSize": {
+                    "button-text": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-compact": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-standard": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "status-value": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-header": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .grid-bg {
+            background-image: 
+                linear-gradient(to right, #334155 1px, transparent 1px),
+                linear-gradient(to bottom, #334155 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface h-screen w-screen overflow-hidden flex flex-col items-center justify-center relative font-body-standard">
+<!-- Ambient Background Motif -->
+<div class="absolute inset-0 z-0 opacity-10 grid-bg pointer-events-none"></div>
+<!-- Main Content Container -->
+<main class="z-10 flex flex-col items-center w-full max-w-md px-container-padding">
+<!-- Header / Identity -->
+<header class="mb-gap-lg flex flex-col items-center text-center">
+<h1 class="font-display-header text-display-header text-primary tracking-tight mb-gap-xs uppercase drop-shadow-[0_0_10px_rgba(255,255,255,0.3)]">TETRIS SUPERVISOR</h1>
+<p class="font-label-compact text-label-compact text-on-surface-variant bg-surface-container-high px-3 py-1 border border-outline-variant rounded-sm inline-flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px]">terminal</span>
+                v1.0.4 [STABLE]
+            </p>
+</header>
+<!-- Navigation / Actions -->
+<nav class="flex flex-col gap-gap-sm w-full">
+<button class="h-touch-target w-full bg-transparent border border-outline hover:border-primary text-primary hover:bg-primary hover:text-surface-container-lowest transition-colors duration-150 flex items-center justify-center gap-gap-sm rounded-sm font-button-text text-button-text uppercase group focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-lowest">
+<span class="material-symbols-outlined text-[18px] group-hover:text-surface-container-lowest">play_arrow</span>
+                START GAME
+            </button>
+<button class="h-touch-target w-full bg-surface-container-low border border-outline-variant text-on-surface-variant opacity-50 cursor-not-allowed flex items-center justify-center gap-gap-sm rounded-sm font-button-text text-button-text uppercase" disabled="">
+<span class="material-symbols-outlined text-[18px]">history</span>
+                RESUME SESSION
+            </button>
+<button class="h-touch-target w-full bg-transparent border border-outline hover:border-primary text-on-surface hover:text-primary transition-colors duration-150 flex items-center justify-center gap-gap-sm rounded-sm font-button-text text-button-text uppercase group focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-lowest">
+<span class="material-symbols-outlined text-[18px]">settings</span>
+                OPTIONS
+            </button>
+<button class="h-touch-target w-full bg-transparent border border-outline hover:border-primary text-on-surface hover:text-primary transition-colors duration-150 flex items-center justify-center gap-gap-sm rounded-sm font-button-text text-button-text uppercase group focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-lowest">
+<span class="material-symbols-outlined text-[18px]">sports_esports</span>
+                CONTROLS
+            </button>
+<button class="h-touch-target w-full mt-gap-md bg-transparent border border-error hover:bg-error hover:text-on-error text-error transition-colors duration-150 flex items-center justify-center gap-gap-sm rounded-sm font-button-text text-button-text uppercase group focus:outline-none focus:ring-2 focus:ring-error focus:ring-offset-2 focus:ring-offset-surface-container-lowest">
+<span class="material-symbols-outlined text-[18px] group-hover:text-on-error">power_settings_new</span>
+                EXIT PROTOCOL
+            </button>
+</nav>
+<!-- Footer Stats / Server Status -->
+<footer class="mt-gap-lg flex justify-between w-full border-t border-outline-variant pt-gap-sm">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-compact text-label-compact">SYS: ONLINE</span>
+</div>
+<div class="font-label-compact text-label-compact text-on-surface-variant">
+                L: 00 | S: 0000
+            </div>
+</footer>
+</main>
+</body></html>

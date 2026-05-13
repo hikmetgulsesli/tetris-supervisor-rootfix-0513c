@@ -1,0 +1,50 @@
+[
+  {
+    "screenId": "eca05e55c5454907bc3a306df4eb5042",
+    "title": "Pause Overlay",
+    "htmlFile": "eca05e55c5454907bc3a306df4eb5042.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzM4ODc1OTNlOTllMTRmODdiMDliMmUyNTM0YzBjYzZiEgsSBxCqtuymzhMYAZIBIwoKcHJvamVjdF9pZBIVQhMxMzQ5MDcxOTc1MTAxNjM3ODM5&filename=&opi=96797242",
+    "localHtml": "/home/setrox/projects/tetris-supervisor-rootfix-0513c/stitch/eca05e55c5454907bc3a306df4eb5042.html"
+  },
+  {
+    "screenId": "76d8b04ea1b64746b542acfa3bd48241",
+    "title": "Main Menu",
+    "htmlFile": "76d8b04ea1b64746b542acfa3bd48241.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzM4MTgyYmY3YTk4NDRiZWY4ODFjZGRmNDY2MTRhYjhhEgsSBxCqtuymzhMYAZIBIwoKcHJvamVjdF9pZBIVQhMxMzQ5MDcxOTc1MTAxNjM3ODM5&filename=&opi=96797242",
+    "localHtml": "/home/setrox/projects/tetris-supervisor-rootfix-0513c/stitch/76d8b04ea1b64746b542acfa3bd48241.html"
+  },
+  {
+    "screenId": "f381cd5f48ff4801af5bce7f7522935e",
+    "title": "Game Board",
+    "htmlFile": "f381cd5f48ff4801af5bce7f7522935e.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzY4OTg1ZjliOTFiODQzMTA4NTAwYjFlZWQxMTBjOWE2EgsSBxCqtuymzhMYAZIBIwoKcHJvamVjdF9pZBIVQhMxMzQ5MDcxOTc1MTAxNjM3ODM5&filename=&opi=96797242",
+    "localHtml": "/home/setrox/projects/tetris-supervisor-rootfix-0513c/stitch/f381cd5f48ff4801af5bce7f7522935e.html"
+  },
+  {
+    "screenId": "17b87133ca4041398b4c44a1febd66fd",
+    "title": "Controls Help",
+    "htmlFile": "17b87133ca4041398b4c44a1febd66fd.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzgxZGIwMjAxNjhmMTQyZTBiOTIwZDViODU0NWM4OGMzEgsSBxCqtuymzhMYAZIBIwoKcHJvamVjdF9pZBIVQhMxMzQ5MDcxOTc1MTAxNjM3ODM5&filename=&opi=96797242",
+    "localHtml": "/home/setrox/projects/tetris-supervisor-rootfix-0513c/stitch/17b87133ca4041398b4c44a1febd66fd.html"
+  },
+  {
+    "screenId": "36d6e49b4d5f43abb01ef75d059e74f1",
+    "title": "Game Over",
+    "htmlFile": "36d6e49b4d5f43abb01ef75d059e74f1.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzRjYTQ0NWM0N2Q3NzQ4NzU4ODVkMmJjNWU3OTExMjk5EgsSBxCqtuymzhMYAZIBIwoKcHJvamVjdF9pZBIVQhMxMzQ5MDcxOTc1MTAxNjM3ODM5&filename=&opi=96797242",
+    "localHtml": "/home/setrox/projects/tetris-supervisor-rootfix-0513c/stitch/36d6e49b4d5f43abb01ef75d059e74f1.html"
+  },
+  {
+    "screenId": "57f59a724d304edc94c9d168b6bc829f",
+    "title": "Game Options",
+    "htmlFile": "57f59a724d304edc94c9d168b6bc829f.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzc0YjY2ZjBlNmEyYTQ3ODBiZTkzNTA1M2YzZGUzZTMzEgsSBxCqtuymzhMYAZIBIwoKcHJvamVjdF9pZBIVQhMxMzQ5MDcxOTc1MTAxNjM3ODM5&filename=&opi=96797242",
+    "localHtml": "/home/setrox/projects/tetris-supervisor-rootfix-0513c/stitch/57f59a724d304edc94c9d168b6bc829f.html"
+  }
+]
